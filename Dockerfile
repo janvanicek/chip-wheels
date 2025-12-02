@@ -25,3 +25,6 @@ RUN set -x \
     libdbus-1-dev \
     python3-dev \
     zstd
+
+# Useless change to force rebuild of this layer
+RUN echo "force rebuild"
